@@ -34,6 +34,7 @@ def main() -> int:
             os.remove(path)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(line)
+    os.chmod(os.path.join(out_dir, "entry.txt"), 0o644)
     print(line)
     return 0
 
